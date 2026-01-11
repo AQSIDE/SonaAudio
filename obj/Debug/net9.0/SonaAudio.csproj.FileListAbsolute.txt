@@ -1,0 +1,12 @@
+C:\Users\PC\Desktop\Projects\GameEngine2D\SonaAudio\bin\Debug\net9.0\SonaAudio.deps.json
+C:\Users\PC\Desktop\Projects\GameEngine2D\SonaAudio\bin\Debug\net9.0\SonaAudio.dll
+C:\Users\PC\Desktop\Projects\GameEngine2D\SonaAudio\bin\Debug\net9.0\SonaAudio.pdb
+C:\Users\PC\Desktop\Projects\GameEngine2D\SonaAudio\obj\Debug\net9.0\SonaAudio.csproj.AssemblyReference.cache
+C:\Users\PC\Desktop\Projects\GameEngine2D\SonaAudio\obj\Debug\net9.0\SonaAudio.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\PC\Desktop\Projects\GameEngine2D\SonaAudio\obj\Debug\net9.0\SonaAudio.AssemblyInfoInputs.cache
+C:\Users\PC\Desktop\Projects\GameEngine2D\SonaAudio\obj\Debug\net9.0\SonaAudio.AssemblyInfo.cs
+C:\Users\PC\Desktop\Projects\GameEngine2D\SonaAudio\obj\Debug\net9.0\SonaAudio.csproj.CoreCompileInputs.cache
+C:\Users\PC\Desktop\Projects\GameEngine2D\SonaAudio\obj\Debug\net9.0\SonaAudio.dll
+C:\Users\PC\Desktop\Projects\GameEngine2D\SonaAudio\obj\Debug\net9.0\refint\SonaAudio.dll
+C:\Users\PC\Desktop\Projects\GameEngine2D\SonaAudio\obj\Debug\net9.0\SonaAudio.pdb
+C:\Users\PC\Desktop\Projects\GameEngine2D\SonaAudio\obj\Debug\net9.0\ref\SonaAudio.dll

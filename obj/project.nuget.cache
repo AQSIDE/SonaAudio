@@ -1,0 +1,13 @@
+{
+  "version": 2,
+  "dgSpecHash": "q7cVj4zcUYY=",
+  "success": true,
+  "projectFilePath": "C:\\Users\\PC\\Desktop\\Projects\\GameEngine2D\\SonaAudio\\SonaAudio.csproj",
+  "expectedPackageFiles": [
+    "C:\\Users\\PC\\.nuget\\packages\\opentk.audio.openal\\5.0.0-pre.14\\opentk.audio.openal.5.0.0-pre.14.nupkg.sha512",
+    "C:\\Users\\PC\\.nuget\\packages\\opentk.core\\5.0.0-pre.14\\opentk.core.5.0.0-pre.14.nupkg.sha512",
+    "C:\\Users\\PC\\.nuget\\packages\\opentk.mathematics\\5.0.0-pre.14\\opentk.mathematics.5.0.0-pre.14.nupkg.sha512",
+    "C:\\Users\\PC\\.nuget\\packages\\system.runtime.compilerservices.unsafe\\6.0.0\\system.runtime.compilerservices.unsafe.6.0.0.nupkg.sha512"
+  ],
+  "logs": []
+}

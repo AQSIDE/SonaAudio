@@ -1,0 +1,86 @@
+{
+  "runtimeTarget": {
+    "name": ".NETCoreApp,Version=v9.0",
+    "signature": ""
+  },
+  "compilationOptions": {},
+  "targets": {
+    ".NETCoreApp,Version=v9.0": {
+      "SonaAudio/1.0.0": {
+        "dependencies": {
+          "OpenTK.Audio.OpenAL": "5.0.0-pre.14"
+        },
+        "runtime": {
+          "SonaAudio.dll": {}
+        }
+      },
+      "OpenTK.Audio.OpenAL/5.0.0-pre.14": {
+        "dependencies": {
+          "OpenTK.Core": "5.0.0-pre.14",
+          "OpenTK.Mathematics": "5.0.0-pre.14"
+        },
+        "runtime": {
+          "lib/net8.0/OpenTK.Audio.OpenAL.dll": {
+            "assemblyVersion": "5.0.0.0",
+            "fileVersion": "5.0.0.0"
+          }
+        }
+      },
+      "OpenTK.Core/5.0.0-pre.14": {
+        "runtime": {
+          "lib/net8.0/OpenTK.Core.dll": {
+            "assemblyVersion": "5.0.0.0",
+            "fileVersion": "5.0.0.0"
+          }
+        }
+      },
+      "OpenTK.Mathematics/5.0.0-pre.14": {
+        "dependencies": {
+          "System.Runtime.CompilerServices.Unsafe": "6.0.0"
+        },
+        "runtime": {
+          "lib/net8.0/OpenTK.Mathematics.dll": {
+            "assemblyVersion": "5.0.0.0",
+            "fileVersion": "5.0.0.0"
+          }
+        }
+      },
+      "System.Runtime.CompilerServices.Unsafe/6.0.0": {}
+    }
+  },
+  "libraries": {
+    "SonaAudio/1.0.0": {
+      "type": "project",
+      "serviceable": false,
+      "sha512": ""
+    },
+    "OpenTK.Audio.OpenAL/5.0.0-pre.14": {
+      "type": "package",
+      "serviceable": true,
+      "sha512": "sha512-dnZ1TTrv9xTDGeZwJDlLk6DyvE8T7ivJhqDdCsuN0VOvi6jzTL2Dv/oXkCN7EfccaO6woUt/Dk5VtCXRH+nfzw==",
+      "path": "opentk.audio.openal/5.0.0-pre.14",
+      "hashPath": "opentk.audio.openal.5.0.0-pre.14.nupkg.sha512"
+    },
+    "OpenTK.Core/5.0.0-pre.14": {
+      "type": "package",
+      "serviceable": true,
+      "sha512": "sha512-sE0Bv4pfNWHBXibrclMQL7QmJXVG/iF0ZTj5wR3yBqygdDcmBxJpIZ8ozco11mnwRsUDtNPUL4p+MP8Usck0Ug==",
+      "path": "opentk.core/5.0.0-pre.14",
+      "hashPath": "opentk.core.5.0.0-pre.14.nupkg.sha512"
+    },
+    "OpenTK.Mathematics/5.0.0-pre.14": {
+      "type": "package",
+      "serviceable": true,
+      "sha512": "sha512-cZq20m6e7YpjcB2KRs6mmSrm11fPd+1X85V/1LA0GzIYEPRbaevQ6Eo1ouMUm7W5V7LxgPPCd1m6/NJJnjlIfA==",
+      "path": "opentk.mathematics/5.0.0-pre.14",
+      "hashPath": "opentk.mathematics.5.0.0-pre.14.nupkg.sha512"
+    },
+    "System.Runtime.CompilerServices.Unsafe/6.0.0": {
+      "type": "package",
+      "serviceable": true,
+      "sha512": "sha512-/iUeP3tq1S0XdNNoMz5C9twLSrM/TH+qElHkXWaPvuNOt+99G75NrV0OS2EqHx5wMN7popYjpc8oTjC1y16DLg==",
+      "path": "system.runtime.compilerservices.unsafe/6.0.0",
+      "hashPath": "system.runtime.compilerservices.unsafe.6.0.0.nupkg.sha512"
+    }
+  }
+}
